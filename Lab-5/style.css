@@ -40,7 +40,7 @@ a[href$=".pdf"] {
   Питання: чому PDF-файли вже не підкреслені але все ж лишились зелені? */
 
 a {
-  colot: violet;
+  color: violet;
   text-decoration: none;
 }
 
